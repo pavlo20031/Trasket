@@ -1,0 +1,148 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: center no-repeat url(../img/bg-trascket.jpg);
+    background-size: cover;
+    font-family: "DM sans";
+    font-size:14px;
+}
+
+.trasket__img{
+    width: 40px;
+    height: 40px;
+}
+
+.trasket__links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: white;
+}
+
+.trasket__item{
+    width: 60px;
+    padding: 10px;
+    border-radius: 2px;
+    transition-property:background-color;
+    transition-duration: 100ms;
+    transition-timing-function: ease;
+}
+
+.trasket__item:hover{
+    background-color: rgba(248, 248, 255, 0.29);
+}
+
+.trasket__item:focus,
+.trasket__item:active{
+    outline: 3px solid white;
+    background-color: rgba(248, 248, 255, 0.715);
+}
+
+.trasket__list{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-left: 5px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    background-color: rgb(52, 21, 21);
+}
+
+.footer__imgs{
+    width: 30px;
+}
+
+.footer__img{
+    width: 42px;
+    height: 42px;
+}
+
+.footer__form{
+    padding: 0 10px;
+    border-radius: 20px;
+    width: 250px;
+    display: flex;
+    gap: 10px;
+    background-color:rgba(255, 255, 255, 0.518)
+}
+
+.footer__input{
+    width: 100%;
+    padding: 0 20px;
+    background-color: transparent;
+}
+
+.footer__list{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer__item{
+    border-radius: 3px;
+    transition-property:background-color;
+    transition-duration: 100ms;
+    transition-timing-function: ease;
+}
+
+.footer__item:is(:hover,:focus){
+    background-color: rgba(255, 255, 255, 0.101);
+}
+
+.footer__item:nth-child(2){
+background-color: transparent;
+}
+
+.footer__form:focus-within{
+    outline: 1px solid white;
+background-color: rgba(255, 255, 255, 0.444);
+}
+
+.footer__lists{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 100%;
+}
+
+.footer__btn{
+    padding: 0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer__icon{
+    fill: white;
+    width: 20px;
+    height: 15px;
+}
+
+.footer__items{
+    display: flex;
+    padding: 5px;
+    border-radius: 5px;
+    transition-property:background-color ;
+    transition-duration: 100ms;
+    transition-timing-function: ease;
+}
+
+.footer__items:is(:hover,:focus){
+    background-color: rgba(255, 255, 255, 0.101);
+}
+
+.footer__items:last-child{
+    width: 80px;
+}
